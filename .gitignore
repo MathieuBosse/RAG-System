@@ -1,0 +1,79 @@
+# Document files
+*.pdf
+*.docx
+*.doc
+*.txt
+*.csv
+*.ipynb
+
+# Vector indices
+*.pkl
+*.json
+index_storage/
+storage/
+
+# API keys and credentials
+.env
+.env.local
+.env.production
+config.json
+secrets.json
+api_keys.py
+service_account.json
+credentials.json
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Test files
+test_*.py
+*_test.py
+tests/
+
+# Cache directories
+.cache/
+__pycache__/
+.huggingface/
