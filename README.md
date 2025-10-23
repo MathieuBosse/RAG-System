@@ -9,16 +9,7 @@ A comprehensive Python module for implementing Retrieval-Augmented Generation (R
 - Asynchronous file operations and real-time synchronization
 - Pub/Sub integration for automatic index updates
 - Modular architecture with clean separation of concerns
-
-## Skills Demonstrated
-
-- Cloud infrastructure integration (Google Cloud Storage, Pub/Sub)
-- Vector database operations (LlamaIndex, embeddings)
-- Asynchronous programming and concurrent operations
-- File system monitoring and event-driven architecture
-- Error handling and robust system design
-- Scalable architecture for multi-user applications
-
+  
 ## Supported File Formats
 
 - PDF documents
@@ -118,4 +109,5 @@ Set the following environment variables:
 - Credentials are passed securely through service account keys
 - File access is controlled through GCS permissions
 - User data is isolated in separate indices
+
 - Sensitive configuration is externalized
